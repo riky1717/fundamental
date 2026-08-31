@@ -24,17 +24,17 @@ if(score > 70){
 
     const randominput = 12345;
     if (typeof randominput === 'string') {
-        console.log('input string');{
-            else 
-        }
+        console.log('input string');
+        
+        
     }
 
     // if else if ... else
         const studentscore = 60
     if (studentscore > 70)
         console.log('c');
-        { else if  (studentscore > 80)
+        else if  (studentscore > 80)
             console.log('b');
-        } else if (studentscore > 90)
+        else if (studentscore > 90)
         {console.log('A');
     }
