@@ -1,0 +1,13 @@
+<script>
+    const productsname = ['indomie goreng', 'pepsodent', 'cheetos'];
+    const productsprice = [3100, 19000, 11000];
+    const productsStock = [200, 130, 300];
+    let printproducts = '';
+productsname.forEach((item, index) => {
+    printproducts += '$[index+1]. [item] \n'
+});
+const input = prompt(printproducts + 'masukan nomor produk:');
+productsname[input-1];
+productsprice[-1];
+productsStock[-1];
+</script>
